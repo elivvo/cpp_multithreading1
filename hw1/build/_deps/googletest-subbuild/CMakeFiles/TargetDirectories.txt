@@ -1,0 +1,3 @@
+/home/elivvo/mt_vk/hw1/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+/home/elivvo/mt_vk/hw1/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+/home/elivvo/mt_vk/hw1/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir
